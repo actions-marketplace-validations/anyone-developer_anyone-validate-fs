@@ -46,7 +46,7 @@
     "recursive-diff": "^1.0.8",
     "rrdir": "^8.2.0",
     "treeify": "^1.1.0",
-    "tty-table": "^4.1.3"
+    "tty-table": "^7.2.3"
   },
   "optionalDependencies": {
     "@actions/core": "^1.2.6"
